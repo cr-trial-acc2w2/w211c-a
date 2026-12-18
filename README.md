@@ -1,1 +1,1 @@
-# w211c-a
+# w211c-a posctl A2
